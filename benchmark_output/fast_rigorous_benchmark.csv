@@ -1,0 +1,10 @@
+Model,Input,Threshold,Accuracy,Recall (Sens),Specificity,Precision,ROC_AUC,Confusion (TP/FP/TN/FN)
+Random Forest,Raw Baseline,0.50 (Default),76.09% (±3.6%),63.79% (±10.8%),85.00%,75.51%,0.8295 (±0.031),37/12/68/21
+Random Forest,Preprocessed,0.50 (Default),79.71% (±7.3%),62.07% (±9.4%),92.50%,85.71%,0.9062 (±0.056),36/6/74/22
+Random Forest,Preprocessed,0.41 (Validated),81.88%,82.76%,81.25%,76.19%,0.9062,48/15/65/10
+Logistic Regression,Raw Baseline,0.50 (Default),77.54% (±2.9%),70.69% (±13.2%),82.50%,74.55%,0.8513 (±0.036),41/14/66/17
+Logistic Regression,Preprocessed,0.50 (Default),75.36% (±5.1%),65.52% (±4.7%),82.50%,73.08%,0.8246 (±0.052),38/14/66/20
+Logistic Regression,Preprocessed,0.50 (Validated),75.36%,65.52%,82.50%,73.08%,0.8246,38/14/66/20
+DenseNet-121,Raw Baseline,0.50 (Default),71.43%,50.00%,87.50%,75.00%,0.8177,6/2/14/6
+DenseNet-121,Preprocessed,0.50 (Default),75.00%,58.33%,87.50%,77.78%,0.9271,7/2/14/5
+DenseNet-121,Preprocessed,0.38 (Validated Youden's J),82.14%,83.33%,81.25%,76.92%,0.9271,10/3/13/2

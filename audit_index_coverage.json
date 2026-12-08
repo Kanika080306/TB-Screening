@@ -1,0 +1,254 @@
+[
+  {
+    "index": 1,
+    "year": "2020",
+    "title": "Rethinking Computer-Aided Tuberculosis Diagnosis",
+    "pubmed": false,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1109/CVPR42600.2020.00925"
+  },
+  {
+    "index": 2,
+    "year": "2020",
+    "title": "Artificial intelligence for the detection of pulmonary tuberculosis on chest radiographs: a systematic review and meta-analysis",
+    "pubmed": false,
+    "crossref": false,
+    "scholar": true,
+    "doi": "https://doi.org/10.1183/13993003.01878-2020"
+  },
+  {
+    "index": 3,
+    "year": "2021",
+    "title": "External validation of a mobile-based deep learning system for tuberculosis screening in rural primary healthcare",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/S2589-7500(21)00116-3"
+  },
+  {
+    "index": 4,
+    "year": "2021",
+    "title": "Ensemble of EfficientNets for the Diagnosis of Tuberculosis",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1155/2021/9790894"
+  },
+  {
+    "index": 5,
+    "year": "2021",
+    "title": "Triage of Persons With Tuberculosis Symptoms Using Artificial Intelligence-Based Chest Radiograph Interpretation: A Cost-Effectiveness Analysis",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1093/ofid/ofab567"
+  },
+  {
+    "index": 6,
+    "year": "2021",
+    "title": "Independent evaluation of 12 artificial intelligence solutions for the detection of tuberculosis",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1038/s41598-021-03265-0"
+  },
+  {
+    "index": 7,
+    "year": "2022",
+    "title": "The TB Portals database: an open-access resource for tuberculosis research",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1093/nar/gkab1125"
+  },
+  {
+    "index": 8,
+    "year": "2022",
+    "title": "Utilization of artificial intelligence for tuberculosis screening in Nepal",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2022.08.002"
+  },
+  {
+    "index": 9,
+    "year": "2022",
+    "title": "Evaluation of chest X-ray with automated interpretation algorithms for mass tuberculosis screening in prisons: a cross-sectional study",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.lana.2022.100388"
+  },
+  {
+    "index": 10,
+    "year": "2022",
+    "title": "Drug-Resistant Tuberculosis Treatment Recommendation, and Multi-Class Tuberculosis Detection and Classification Using Ensemble Deep Learning-Based System",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.3390/ph16010013"
+  },
+  {
+    "index": 11,
+    "year": "2023",
+    "title": "Revisiting Computer-Aided Tuberculosis Diagnosis",
+    "pubmed": false,
+    "crossref": false,
+    "scholar": true,
+    "doi": "https://doi.org/10.1109/TPAMI.2023.3298155"
+  },
+  {
+    "index": 12,
+    "year": "2023",
+    "title": "Early user perspectives on using computer-aided detection software for interpreting chest X-ray images to enhance access and quality of care for persons with tuberculosis",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1186/s44263-023-00033-2"
+  },
+  {
+    "index": 13,
+    "year": "2023",
+    "title": "Detection of various lung diseases including COVID-19 using extreme learning machine algorithm based on the features extracted from a lightweight CNN architecture",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.bbe.2023.06.003"
+  },
+  {
+    "index": 14,
+    "year": "2023",
+    "title": "Implementing a chest X-ray artificial intelligence tool to enhance tuberculosis screening in India: Lessons learned",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1371/journal.pdig.0000404"
+  },
+  {
+    "index": 15,
+    "year": "2024",
+    "title": "Comparing deep learning models for tuberculosis detection: A retrospective study of digital vs. analog chest radiographs",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2024.05.008"
+  },
+  {
+    "index": 16,
+    "year": "2024",
+    "title": "Diagnostic Accuracy of Artificial Intelligence-Based Chest X-Ray reading for screening of Tuberculosis",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.33314/jnhrc.v22i03.4637"
+  },
+  {
+    "index": 17,
+    "year": "2024",
+    "title": "Prospective Multi-Site Validation of AI to Detect Tuberculosis and Chest X-Ray Abnormalities",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1056/aioa2400018"
+  },
+  {
+    "index": 18,
+    "year": "2024",
+    "title": "From Binary to Multi-Class Classification: A Two-Step Hybrid CNN-ViT Model for Chest Disease Classification Based on X-Ray Images",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.3390/diagnostics14232754"
+  },
+  {
+    "index": 19,
+    "year": "2024",
+    "title": "Detection of other pathologies when utilising computer-assisted digital solutions for TB screening",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.5588/ijtldopen.24.0428"
+  },
+  {
+    "index": 20,
+    "year": "2025",
+    "title": "Cost-effectiveness analysis of AI-assisted chest X-ray interpretation tools for TB screening: a rapid HTA",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.3389/fdgth.2025.1629127"
+  },
+  {
+    "index": 21,
+    "year": "2025",
+    "title": "Multi-modal AI approach for Early Tuberculosis Detection by combining symptom, imaging, and clinical data",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2025.11.012"
+  },
+  {
+    "index": 22,
+    "year": "2025",
+    "title": "Advancing automated tuberculosis detection in chest radiographs through stable policy optimization with clipped objectives",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2025.11.009"
+  },
+  {
+    "index": 23,
+    "year": "2025",
+    "title": "Intrinsic motivation-based exploration for enhancing tuberculosis lesion discovery in sparse annotation chest X-ray datasets",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2025.10.010"
+  },
+  {
+    "index": 24,
+    "year": "2025",
+    "title": "Machine learning-based early detection of tuberculosis in asymptomatic high-risk populations",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2025.10.005"
+  },
+  {
+    "index": 25,
+    "year": "2026",
+    "title": "Analysis of tuberculosis prevalence surveys in Africa: evidence to change the status quo in case finding",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.3389/fpubh.2026.1941743"
+  },
+  {
+    "index": 26,
+    "year": "2026",
+    "title": "Diagnostic accuracy of a DenseNet-121 deep learning algorithm for chest radiograph triage in health assessment applicants: a prospective shadow-mode validation study in Nepal",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1136/bmjopen-2026-124868"
+  },
+  {
+    "index": 27,
+    "year": "2026",
+    "title": "Ultra-portable chest X-ray systems and AI-assisted interpretation tools for tuberculosis screening in India: A narrative review of emerging technologies and operational considerations",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.1016/j.ijtb.2026.07.006"
+  },
+  {
+    "index": 28,
+    "year": "2026",
+    "title": "Interpretable lung-constrained RegNetY-ViT framework for pulmonary tuberculosis classification in chest X-rays with radiological feature-guided neuro-symbolic reasoning",
+    "pubmed": true,
+    "crossref": true,
+    "scholar": true,
+    "doi": "https://doi.org/10.3389/fmed.2026.1908751"
+  }
+]
