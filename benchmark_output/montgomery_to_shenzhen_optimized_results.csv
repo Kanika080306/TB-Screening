@@ -1,0 +1,42 @@
+Features,Alignment,Model,Src_CV_AUC,Accuracy,Precision,Recall_Sens,Specificity,F1_Score,ROC_AUC,TP/FP/TN/FN
+DenseNet121 + ResNet50 + Radiomics (3100d),source_only,"PCA(64) + MLP(128, a=2.0)",,70.54,73.9,64.88,76.38,0.691,0.7602,218/77/249/118
+DenseNet121 + ResNet50 (3072d),source_only,"PCA(64) + MLP(128, a=2.0)",,69.94,71.21,68.45,71.47,0.698,0.7614,230/93/233/106
+DenseNet121 + ResNet50 + Radiomics (3100d),domain_align_zscore,Tuned LogReg (C=0.005),0.8741,69.64,76.47,58.04,81.6,0.6599,0.7558,195/60/266/141
+DenseNet121 + Radiomics (1052d),domain_align_zscore,"PCA(64) + MLP(128, a=2.0)",,69.49,75.57,58.93,80.37,0.6622,0.7579,198/64/262/138
+DenseNet121 + ResNet50 (3072d),domain_align_zscore,Tuned LogReg (C=0.01),0.8741,69.34,76.49,57.14,81.9,0.6542,0.7524,192/59/267/144
+DenseNet121 + ResNet50 + Radiomics (3100d),source_only,Ensemble (LogReg+PCA-LR+SVM+MLP),,69.18,71.57,65.18,73.31,0.6822,0.7575,219/87/239/117
+DenseNet121 + ResNet50 + Radiomics (3100d),domain_align_zscore,Ensemble (LogReg+PCA-LR+SVM+MLP),,68.88,75.0,58.04,80.06,0.6544,0.7577,195/65/261/141
+DenseNet121 (1024d),source_only,"PCA(64) + MLP(128, a=2.0)",,68.88,78.26,53.57,84.66,0.636,0.746,180/50/276/156
+DenseNet121 + ResNet50 + Radiomics (3100d),domain_align_zscore,"PCA(64) + MLP(128, a=2.0)",,68.73,75.1,57.44,80.37,0.6509,0.7619,193/64/262/143
+DenseNet121 + ResNet50 + Radiomics (3100d),domain_align_zscore,PCA(64) + Tuned LogReg (C=0.005),0.8936,68.73,73.98,59.23,78.53,0.6579,0.7579,199/70/256/137
+DenseNet121 + ResNet50 (3072d),source_only,Ensemble (LogReg+PCA-LR+SVM+MLP),,68.73,69.85,67.56,69.94,0.6868,0.7542,227/98/228/109
+DenseNet121 + ResNet50 (3072d),domain_align_zscore,Ensemble (LogReg+PCA-LR+SVM+MLP),,68.73,74.52,58.33,79.45,0.6544,0.7516,196/67/259/140
+DenseNet121 (1024d),domain_align_zscore,"PCA(64) + MLP(128, a=2.0)",,68.73,74.71,58.04,79.75,0.6533,0.7511,195/66/260/141
+DenseNet121 + Radiomics (1052d),source_only,"PCA(64) + MLP(128, a=2.0)",,68.58,82.0,48.81,88.96,0.6119,0.7664,164/36/290/172
+DenseNet121 + ResNet50 + Radiomics (3100d),source_only,"Tuned SVM-RBF (C=2.0, g=scale)",0.8686,68.58,68.5,70.54,66.56,0.695,0.7521,237/109/217/99
+DenseNet121 + ResNet50 (3072d),domain_align_zscore,"PCA(64) + MLP(128, a=2.0)",,68.58,74.06,58.63,78.83,0.6545,0.7495,197/69/257/139
+DenseNet121 (1024d),domain_align_zscore,Ensemble (LogReg+PCA-LR+SVM+MLP),,68.58,74.62,57.74,79.75,0.651,0.746,194/66/260/142
+DenseNet121 + ResNet50 (3072d),domain_align_zscore,PCA(64) + Tuned LogReg (C=0.005),0.8893,68.43,73.26,59.52,77.61,0.6568,0.7542,200/73/253/136
+DenseNet121 + ResNet50 + Radiomics (3100d),source_only,PCA(64) + Tuned LogReg (C=0.005),0.8936,68.43,72.76,60.42,76.69,0.6602,0.7497,203/76/250/133
+DenseNet121 + ResNet50 + Radiomics (3100d),source_only,Tuned LogReg (C=0.005),0.8741,68.43,69.07,68.45,68.4,0.6876,0.7413,230/103/223/106
+DenseNet121 + Radiomics (1052d),source_only,Ensemble (LogReg+PCA-LR+SVM+MLP),,68.28,81.5,48.51,88.65,0.6082,0.7548,163/37/289/173
+DenseNet121 + Radiomics (1052d),source_only,Tuned LogReg (C=0.005),0.8862,68.13,77.53,52.38,84.36,0.6252,0.7543,176/51/275/160
+DenseNet121 + Radiomics (1052d),domain_align_zscore,Ensemble (LogReg+PCA-LR+SVM+MLP),,68.13,73.76,57.74,78.83,0.6477,0.7506,194/69/257/142
+DenseNet121 + ResNet50 + Radiomics (3100d),domain_align_zscore,"Tuned SVM-RBF (C=2.0, g=scale)",0.8686,68.13,73.06,58.93,77.61,0.6524,0.7413,198/73/253/138
+DenseNet121 (1024d),domain_align_zscore,Tuned LogReg (C=0.01),0.8874,67.98,74.03,56.85,79.45,0.6431,0.7473,191/67/259/145
+DenseNet121 + Radiomics (1052d),source_only,"Tuned SVM-RBF (C=2.0, g=scale)",0.8958,67.98,81.63,47.62,88.96,0.6015,0.7444,160/36/290/176
+DenseNet121 + Radiomics (1052d),domain_align_zscore,Tuned LogReg (C=0.005),0.8862,67.82,73.56,57.14,78.83,0.6432,0.7466,192/69/257/144
+DenseNet121 + ResNet50 (3072d),source_only,PCA(64) + Tuned LogReg (C=0.005),0.8893,67.82,71.73,60.42,75.46,0.6559,0.7446,203/80/246/133
+DenseNet121 + ResNet50 (3072d),domain_align_zscore,"Tuned SVM-RBF (C=2.0, g=scale)",0.872,67.82,72.53,58.93,76.99,0.6502,0.7371,198/75/251/138
+DenseNet121 + ResNet50 (3072d),source_only,Tuned LogReg (C=0.01),0.8741,67.67,67.53,69.94,65.34,0.6871,0.7335,235/113/213/101
+DenseNet121 + Radiomics (1052d),domain_align_zscore,"Tuned SVM-RBF (C=2.0, g=scale)",0.8958,67.52,73.36,56.55,78.83,0.6387,0.7416,190/69/257/146
+DenseNet121 + ResNet50 (3072d),source_only,"Tuned SVM-RBF (C=2.0, g=scale)",0.872,67.37,66.85,70.83,63.8,0.6879,0.7432,238/118/208/98
+DenseNet121 (1024d),source_only,Ensemble (LogReg+PCA-LR+SVM+MLP),,67.37,76.55,51.49,83.74,0.6157,0.7404,173/53/273/163
+DenseNet121 (1024d),domain_align_zscore,"Tuned SVM-RBF (C=5.0, g=scale)",0.8949,67.22,73.52,55.36,79.45,0.6316,0.7378,186/67/259/150
+DenseNet121 (1024d),source_only,Tuned LogReg (C=0.01),0.8874,66.92,74.89,52.38,81.9,0.6165,0.7447,176/59/267/160
+DenseNet121 + Radiomics (1052d),source_only,PCA(64) + Tuned LogReg (C=0.005),0.8841,66.77,77.1,49.11,84.97,0.6,0.7442,165/49/277/171
+DenseNet121 + Radiomics (1052d),domain_align_zscore,PCA(64) + Tuned LogReg (C=0.005),0.8841,66.77,72.14,56.25,77.61,0.6321,0.7406,189/73/253/147
+DenseNet121 (1024d),domain_align_zscore,PCA(64) + Tuned LogReg (C=0.005),0.8765,66.77,71.97,56.55,77.3,0.6333,0.7323,190/74/252/146
+DenseNet121 (1024d),source_only,PCA(64) + Tuned LogReg (C=0.005),0.8765,65.86,73.91,50.6,81.6,0.6007,0.7265,170/60/266/166
+DenseNet121 (1024d),source_only,"Tuned SVM-RBF (C=5.0, g=scale)",0.8949,65.41,75.12,47.62,83.74,0.5829,0.7273,160/53/273/176
+64x64 pixels,none,Baseline: RF (no tuning),,57.25,55.42,80.65,33.13,0.657,0.6214,271/218/108/65

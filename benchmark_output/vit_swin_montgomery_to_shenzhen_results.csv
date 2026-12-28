@@ -1,0 +1,41 @@
+Features,Alignment,Model,Src_CV_AUC,Accuracy,Precision,Recall_Sens,Specificity,F1_Score,ROC_AUC,TP/FP/TN/FN
+ViT+Swin+DenseNet+ResNet (4608d),source_only,Tuned SVM-RBF (C=2.0),0.8701,69.18,71.15,66.07,72.39,0.6852,0.7592,222/90/236/114
+ViT+Swin+DenseNet+ResNet (4608d),domain_align_zscore,PCA(64) + LogReg (C=0.005),0.8595,69.03,75.1,58.33,80.06,0.6566,0.774,196/65/261/140
+Swin-T (768d),domain_align_zscore,PCA(64) + MLP(128),,69.03,73.65,60.71,77.61,0.6656,0.7639,204/73/253/132
+ViT+Swin+DenseNet+ResNet (4608d),domain_align_zscore,Ensemble (LR+PCA-LR+SVM+MLP),,68.28,76.03,54.76,82.21,0.6367,0.7622,184/58/268/152
+ViT+Swin+DenseNet+ResNet (4608d),domain_align_zscore,PCA(64) + MLP(128),,68.28,76.25,54.46,82.52,0.6354,0.753,183/57/269/153
+ViT + Swin (1536d),domain_align_zscore,PCA(64) + LogReg (C=0.005),0.8476,68.13,73.58,58.04,78.53,0.6489,0.7496,195/70/256/141
+ViT+Swin+DenseNet+ResNet (4608d),domain_align_zscore,Tuned LogReg (C=0.5),0.886,67.98,75.62,54.46,81.9,0.6332,0.7532,183/59/267/153
+Swin-T (768d),source_only,PCA(64) + MLP(128),,67.82,63.7,85.12,50.0,0.7287,0.7562,286/163/163/50
+ViT+Swin+DenseNet+ResNet (4608d),domain_align_zscore,Tuned SVM-RBF (C=2.0),0.8701,67.82,82.89,46.13,90.18,0.5927,0.7484,155/32/294/181
+ViT + Swin (1536d),domain_align_zscore,Ensemble (LR+PCA-LR+SVM+MLP),,67.67,73.83,56.25,79.45,0.6385,0.7412,189/67/259/147
+Swin-T (768d),domain_align_zscore,PCA(64) + LogReg (C=0.005),0.7967,67.67,70.89,61.61,73.93,0.6592,0.7279,207/85/241/129
+ViT+Swin+DenseNet+ResNet (4608d),source_only,Ensemble (LR+PCA-LR+SVM+MLP),,67.37,64.35,80.06,54.29,0.7135,0.7627,269/149/177/67
+Swin-T (768d),domain_align_zscore,Ensemble (LR+PCA-LR+SVM+MLP),,67.37,71.13,60.12,74.85,0.6516,0.737,202/82/244/134
+ViT-B/16 (768d),domain_align_zscore,PCA(64) + LogReg (C=0.5),0.8397,67.37,71.9,58.63,76.38,0.6459,0.7357,197/77/249/139
+ViT-B/16 (768d),domain_align_zscore,Ensemble (LR+PCA-LR+SVM+MLP),,67.22,73.52,55.36,79.45,0.6316,0.7367,186/67/259/150
+ViT + Swin (1536d),domain_align_zscore,Tuned LogReg (C=0.01),0.8516,67.07,73.6,54.76,79.75,0.628,0.7287,184/66/260/152
+ViT + Swin (1536d),domain_align_zscore,PCA(64) + MLP(128),,66.92,72.08,56.85,77.3,0.6356,0.7438,191/74/252/145
+ViT+Swin+DenseNet+ResNet (4608d),source_only,Tuned LogReg (C=0.5),0.886,66.31,64.6,74.4,57.98,0.6916,0.7413,250/137/189/86
+ViT+Swin+DenseNet+ResNet (4608d),source_only,PCA(64) + LogReg (C=0.005),0.8595,66.16,62.39,83.93,47.85,0.7157,0.7661,282/170/156/54
+ViT + Swin (1536d),domain_align_zscore,Tuned SVM-RBF (C=2.0),0.8508,66.16,78.0,46.43,86.5,0.5821,0.7292,156/44/282/180
+Swin-T (768d),source_only,Ensemble (LR+PCA-LR+SVM+MLP),,66.01,62.88,80.65,50.92,0.7066,0.7392,271/160/166/65
+ViT-B/16 (768d),domain_align_zscore,PCA(64) + MLP(128),,65.86,71.83,53.87,78.22,0.6156,0.7456,181/71/255/155
+ViT-B/16 (768d),source_only,PCA(64) + LogReg (C=0.5),0.8397,65.56,62.56,80.06,50.61,0.7023,0.7419,269/161/165/67
+Swin-T (768d),source_only,Tuned SVM-RBF (C=5.0),0.8237,65.41,64.9,69.35,61.35,0.6705,0.7175,233/126/200/103
+Swin-T (768d),domain_align_zscore,Tuned LogReg (C=0.01),0.8136,65.41,69.04,57.74,73.31,0.6288,0.7027,194/87/239/142
+ViT-B/16 (768d),domain_align_zscore,Tuned SVM-RBF (C=2.0),0.8152,65.26,74.77,47.62,83.44,0.5818,0.7336,160/54/272/176
+ViT-B/16 (768d),domain_align_zscore,Tuned LogReg (C=0.05),0.8336,65.11,70.92,52.98,77.61,0.6065,0.7178,178/73/253/158
+ViT+Swin+DenseNet+ResNet (4608d),source_only,PCA(64) + MLP(128),,64.95,61.11,85.12,44.17,0.7114,0.7591,286/182/144/50
+Swin-T (768d),domain_align_zscore,Tuned SVM-RBF (C=5.0),0.8237,64.5,72.25,48.81,80.67,0.5826,0.7131,164/63/263/172
+ViT-B/16 (768d),source_only,PCA(64) + MLP(128),,63.9,60.95,80.36,46.93,0.6932,0.743,270/173/153/66
+ViT-B/16 (768d),source_only,Ensemble (LR+PCA-LR+SVM+MLP),,63.6,59.96,85.12,41.41,0.7036,0.7454,286/191/135/50
+Swin-T (768d),source_only,Tuned LogReg (C=0.01),0.8136,63.6,62.6,70.24,56.75,0.662,0.7096,236/141/185/100
+Swin-T (768d),source_only,PCA(64) + LogReg (C=0.005),0.7967,63.44,60.35,81.55,44.79,0.6937,0.7342,274/180/146/62
+ViT + Swin (1536d),source_only,PCA(64) + MLP(128),,63.29,59.32,88.1,37.73,0.709,0.7578,296/203/123/40
+ViT + Swin (1536d),source_only,Tuned SVM-RBF (C=2.0),0.8508,62.39,58.82,86.31,37.73,0.6996,0.7478,290/203/123/46
+ViT-B/16 (768d),source_only,Tuned SVM-RBF (C=2.0),0.8152,61.78,58.56,84.52,38.34,0.6918,0.7257,284/201/125/52
+ViT + Swin (1536d),source_only,Ensemble (LR+PCA-LR+SVM+MLP),,60.73,57.17,90.18,30.37,0.6998,0.7538,303/227/99/33
+ViT + Swin (1536d),source_only,PCA(64) + LogReg (C=0.005),0.8476,59.52,56.03,94.05,23.93,0.7022,0.7577,316/248/78/20
+ViT-B/16 (768d),source_only,Tuned LogReg (C=0.05),0.8336,58.76,55.72,91.37,25.15,0.6922,0.7219,307/244/82/29
+ViT + Swin (1536d),source_only,Tuned LogReg (C=0.01),0.8516,58.46,55.62,89.88,26.07,0.6871,0.7348,302/241/85/34
