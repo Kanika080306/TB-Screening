@@ -184,3 +184,66 @@ This project is developed for academic and research purposes. It is an experimen
 ## Project Status
 
 **Status:** Research and experimental development.
+
+
+---
+
+## Project Progress Update (What Is Done Till Now)
+
+### 1. Datasets Audited & Cleaned
+Both datasets were audited with **0 null values, 0 duplicates, and 0 missing image files**:
+
+| Dataset | Total Images | Normal (0) | Abnormal / TB (1) | Source |
+| :--- | :---: | :---: | :---: | :--- |
+| **Montgomery County CXR** | **138** | 80 | 58 | USA (`raddar/tuberculosis-chest-xrays-montgomery`) |
+| **Shenzhen Hospital CXR** | **662** | 326 | 336 | China (`raddar/tuberculosis-chest-xrays-shenzhen`) |
+
+### 2. In-Domain Benchmark (Montgomery Only)
+- **Raw Baseline vs. Approach A Preprocessing** (Aspect-ratio letterboxing + Median denoising + CLAHE + Unsharp masking).
+- Image sharpness (Spatial Frequency) increased from **5.61 → 43.68 (+678%)**, EME local contrast from **33.53 → 37.20 (+10.9%)**.
+- Statistical bias audit identified significant **gender bias** ($p = 0.0006$) and **age confounding** ($p < 0.0001$).
+- Stratified 5-fold CV (all 138 cases):
+  - **Random Forest:** `76.09%` (raw) → **`79.71%`** (prep, τ=0.50) / **`81.88%`** (prep, validated τ=0.41), ROC-AUC **`0.9062`**.
+  - **DenseNet-121:** `71.43%` / `0.8177` AUC (raw) → `75.00%` / **`0.9271` AUC** (prep, τ=0.50) → **`82.14%` Acc / `83.33%` Recall** at validated τ=0.38.
+
+### 3. Cross-Dataset & Mixed-Dataset Experiments (Montgomery ↔ Shenzhen)
+Initial Random Forest (`64×64` preprocessed pixels) benchmark in `cross_dataset_experiments.py`:
+
+| Experiment | Train N | Test N | Accuracy | Recall | Specificity | ROC-AUC |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **100% Montgomery → 100% Shenzhen** | 138 | 662 | 57.25% | 80.65% | 33.13% | 0.6214 |
+| **100% Shenzhen → 100% Montgomery** | 662 | 138 | 52.90% | 89.66% | 26.25% | 0.6718 |
+| **Train (60% Mont + 40% Shen) → Test (40% Mont + 60% Shen)** | 346 | 454 | **76.21%** | 74.78% | 77.63% | **0.8233** |
+| **Train (40% Mont + 60% Shen) → Test (60% Mont + 40% Shen)** | 454 | 346 | **78.90%** | 77.98% | 79.78% | **0.8612** |
+
+### 4. Improving Pure Cross-Dataset Transfer (100% Montgomery → 100% Shenzhen)
+Zero-leakage pipeline (strict source-only 5-fold CV hyperparameter tuning inside Montgomery, zero peeking at Shenzhen labels) across domain-invariant preprocessing (border auto-crop + 1st–99th percentile clipping + letterboxing + CLAHE + unsharp mask), engineered radiomics/asymmetry/texture features, ImageNet CNNs, Vision Transformers, and CXR-pretrained **TorchXRayVision**:
+
+| Stage / Backbone | Best Model | Accuracy | Precision | Recall | Specificity | F1 | ROC-AUC |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Baseline (64×64 pixels) | Random Forest (no tuning) | 57.25% | 55.42% | 80.65% | 33.13% | 0.6570 | 0.6214 |
+| ImageNet DenseNet-121 (1024d) | LogReg (C=0.05, source_only) | 68.13% | 77.78% | 52.08% | 84.66% | 0.6239 | 0.7534 |
+| ImageNet DenseNet-121 Fine-Tuned | End-to-end (8ep) | 64.50% | 60.86% | 84.23% | 44.17% | 0.7066 | 0.7717 |
+| ImageNet DenseNet + ResNet + Radiomics (3100d) | PCA(64) + MLP(128) | 70.54% | 73.90% | 64.88% | 76.38% | 0.6910 | 0.7602 |
+| ImageNet Swin-T (768d) | PCA(64) + MLP(128, aligned) | 69.03% | 73.65% | 60.71% | 77.61% | 0.6656 | 0.7639 |
+| ImageNet ViT+Swin+DN+RN (4608d) | Tuned SVM-RBF / LogReg | 69.18% | 71.15% | 66.07% | 72.39% | 0.6852 | 0.7740 |
+| **CXR-Pretrained TXV DenseNet-121 (1024d, TTA)** | **Tuned LogReg (C=0.001, aligned)** | **76.74%** | **79.74%** | **72.62%** | **80.98%** | **0.7601** | **0.8467** |
+| **TXV + ViT-B/16 Fusion (1792d)** | **Tuned SVM-RBF (C=1.0, aligned)** | 75.68% | **85.71%** | 62.50% | **89.26%** | 0.7229 | **0.8472** |
+
+### New Scripts & Result Files Added
+- `cross_dataset_experiments.py` → `benchmark_output/cross_dataset_montgomery_shenzhen_results.csv`
+- `improve_cross_dataset.py` → `benchmark_output/cross_dataset_improved_results.csv`
+- `optimize_montgomery_to_shenzhen.py` → `benchmark_output/montgomery_to_shenzhen_optimized_results.csv`
+- `vit_cross_dataset.py` → `benchmark_output/vit_swin_montgomery_to_shenzhen_results.csv`
+- `cxr_pretrained_benchmark.py` → `benchmark_output/txv_montgomery_to_shenzhen_results.csv`
+- `txv_fusion_benchmark.py` → `benchmark_output/txv_multibackbone_fusion_results.csv`
+
+---
+
+## Roadmap (What We Are Planning Next)
+
+1. **Approach B — Lung-Mask Segmentation:** Apply anatomical lung segmentation masks to both Montgomery and Shenzhen to remove hospital-specific borders, markers (`L`/`R`), neck, and arms before running TorchXRayVision.
+2. **Fine-Tune TorchXRayVision DenseNet-121:** Lightly fine-tune the last dense block (`denseblock4` + `norm5`) on Montgomery (and evaluate reverse direction 100% Shenzhen → 100% Montgomery) with strong regularization and augmentation.
+3. **Target 80%+ Cross-Dataset Accuracy:** Combine lung-masked preprocessing + CXR-pretrained fine-tuning + source-CV threshold calibration.
+4. **Explainability (Grad-CAM):** Visualize saliency maps on unseen Shenzhen test cases to verify the model focuses on pulmonary lesions rather than non-lung artifacts.
+5. **Higher-Resolution Evaluation (`512 × 512`):** Benchmark whether higher spatial resolution improves detection of subtle nodules and apical cavities.

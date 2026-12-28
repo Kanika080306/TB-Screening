@@ -1,0 +1,5 @@
+Experiment,Model,Train_N,Test_N,Accuracy,Precision,Recall_Sens,Specificity,F1_Score,ROC_AUC,TP/FP/TN/FN
+1A: 100% Montgomery -> 100% Shenzhen,Random Forest,138,662,57.25,55.42,80.65,33.13,0.657,0.6214,271/218/108/65
+1B: 100% Shenzhen -> 100% Montgomery,Random Forest,662,138,52.9,46.85,89.66,26.25,0.6154,0.6718,52/59/21/6
+2A: Train(60% Mont + 40% Shen) -> Test(40% Mont + 60% Shen),Random Forest,346,454,76.21,76.82,74.78,77.63,0.7578,0.8233,169/51/177/57
+2B: Train(40% Mont + 60% Shen) -> Test(60% Mont + 40% Shen),Random Forest,454,346,78.9,78.44,77.98,79.78,0.7821,0.8612,131/36/142/37

@@ -1,0 +1,3 @@
+benchmark_output/*.npz
+__pycache__/
+*.pyc

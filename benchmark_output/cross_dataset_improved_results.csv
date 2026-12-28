@@ -1,0 +1,9 @@
+Experiment,Method,Train_N,Test_N,Accuracy,Precision,Recall_Sens,Specificity,F1_Score,ROC_AUC,TP/FP/TN/FN
+100% Montgomery -> 100% Shenzhen,Baseline: RF (64x64 pixels),138,662,57.25,55.42,80.65,33.13,0.657,0.6214,271/218/108/65
+100% Shenzhen -> 100% Montgomery,Baseline: RF (64x64 pixels),662,138,52.9,46.85,89.66,26.25,0.6154,0.6718,52/59/21/6
+100% Montgomery -> 100% Shenzhen,DenseNet121_Feat + LogReg(C=0.05),138,662,68.13,77.78,52.08,84.66,0.6239,0.7534,175/50/276/161
+100% Montgomery -> 100% Shenzhen,DenseNet121_Feat + SVM(RBF),138,662,60.88,58.97,75.3,46.01,0.6614,0.7059,253/176/150/83
+100% Montgomery -> 100% Shenzhen,DenseNet121_Feat + RandomForest,138,662,64.65,80.36,40.18,89.88,0.5357,0.7052,135/33/293/201
+100% Shenzhen -> 100% Montgomery,DenseNet121_Feat + LogReg(C=0.05),662,138,76.81,75.0,67.24,83.75,0.7091,0.8308,39/13/67/19
+100% Shenzhen -> 100% Montgomery,DenseNet121_Feat + SVM(RBF),662,138,68.84,58.43,89.66,53.75,0.7075,0.8353,52/37/43/6
+100% Shenzhen -> 100% Montgomery,DenseNet121_Feat + RandomForest,662,138,72.46,70.0,60.34,81.25,0.6481,0.7897,35/15/65/23
